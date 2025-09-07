@@ -1,0 +1,54 @@
+import { AiProject } from '../types';
+
+// --- DATOS DE PROYECTOS CON IA ---
+// Proyectos que demuestran el uso de inteligencia artificial en el proceso de diseño.
+export const AI_PROJECTS_DATA: AiProject[] = [
+    {
+        id: 1,
+        title: { es: "IA para Redes Sociales", en: "Social Media with IA" },
+        coverImageUrl: "/XeroPick.png",
+        description: {
+            es: "Una exploración de la fusión entre la estética orgánica y la robótica para crear un conjunto de iconos de aplicaciones único. La IA generó conceptos iniciales que luego fueron refinados y vectorizados.",
+            en: "An exploration of fusing organic and robotic aesthetics to create a unique app icon set. The AI generated initial concepts which were then refined and vectorized."
+        },
+        challenge: {
+            es: "El principal desafío era integrar una imagen generada por inteligencia artificial en un flujo de trabajo de diseño profesional, asegurando que el resultado final no solo fuera estéticamente atractivo, sino que también cumpliera con objetivos de comunicación y se alineara con una identidad de marca específica. Las imágenes de IA, aunque creativas, a menudo pueden carecer de la intención estratégica, la composición precisa y el toque humano necesarios para una pieza de marketing efectiva. El reto consistía en transformar un recurso generado automáticamente en un post de social media pulido, coherente y con un propósito claro.",
+            en: "The primary challenge was to seamlessly integrate an AI-generated image into a professional design workflow, ensuring the final result was not only aesthetically pleasing but also met specific communication objectives and aligned with a distinct brand identity. While creative, AI-generated visuals can often lack the strategic intent, precise composition, and human touch required for an effective piece of marketing. The challenge was to transform an machine-generated asset into a polished, cohesive, and purpose-driven social media post."
+        },
+        solution: {
+            es: "La solución fue adoptar un flujo de trabajo híbrido que combina lo mejor de ambos mundos. Primero, utilicé la IA como un motor de ideación para generar rápidamente la base visual y explorar diversos conceptos creativos. Una vez obtenida la imagen base, la llevé a Photoshop para una intervención artística y estratégica. En Photoshop, realicé ajustes clave en la composición para guiar la mirada del espectador, corregí y unifiqué la paleta de colores para alinearla con la identidad visual de la marca, y finalmente, integré la tipografía y otros elementos gráficos.",
+            en: "The solution was to implement a hybrid workflow that combines the best of both worlds. First, I leveraged AI as an ideation engine to rapidly generate the visual foundation and explore diverse creative concepts. Once the base image was selected, I brought it into Photoshop for artistic and strategic intervention. In Photoshop, I made key compositional adjustments to guide the viewer's eye, performed color correction to match the brand's visual identity, and integrated typography and other graphic elements."
+        },
+        prompt: {
+            es: "Crea una imagen donde integres el producto de la segunda imagen en la primera imagen, cambia los colores por tonalidades verde aqua, y en lugar de hojas de menta que los elementos tengan que ver con el sabor wintergreen, incorporando hojas de la planta gaulteria asi como algunas bayas, en estilo cinematografico, luces realistas 4k, coherencia de imagen sin deformidad, manten legibles los textos y crea una sensación de movimiento. Prompt para animación: Anima de forma dinamica la caida de las hojas detras del producto principal, no modifiques el texto del producto, animación ease out sencilla de calidad cinematografica.",
+            en: "Create an image where you integrate the product from the second image into the first image, change the colors to aqua green tones, and instead of mint leaves, the elements should relate to the wintergreen flavor, incorporating wintergreen plant leaves as well as some berries, in a cinematic style, realistic 4k lighting, image coherence without deformity, keep texts legible and create a sense of movement. Prompt for animation: Dynamically animate the falling leaves behind the main product, do not modify the product text, simple cinematic quality ease-out animation."
+        },
+        modelUsed: "Gpt 4 y Gemini 2.5 Flash",
+        processImages: ["/XeroPickProcess1.jpg", "/XeroPickProcess2.jpg"],
+        finalMockups: ["/XeroPickFinal1.png", "/XeroPickFinal.png"]
+    },
+    {
+        id: 2,
+        title: { es: "Automatización de Parrilla de Contenidos", en: "Content Packaging Automation" },
+        coverImageUrl: "AutoFinal.png",
+        description: {
+            es: "Desarrollé una solución de automatización con n8n que integra IA (Gemini Pro, Claude y ChatGPT) para generar parrillas de contenido para redes sociales. El sistema analiza sitios web de clientes y noticias relevantes, produce borradores de publicaciones optimizados y los entrega directamente en Google Docs para su revisión y diseño.",
+            en: "I developed an automation solution using n8n that integrates AI (Gemini Pro, Claude, and ChatGPT) to generate social media content grids. The system analyzes client websites and relevant news, produces optimized post drafts, and delivers them directly to Google Docs for review and design."
+        },
+        challenge: {
+            es: "El desafío principal era optimizar el proceso de creación de contenido para redes sociales. Los métodos manuales son lentos, repetitivos y consumen muchos recursos, lo que limita la capacidad de los equipos para escalar la producción y mantener una presencia digital constante y relevante. La meta era encontrar una manera de generar ideas y borradores de contenido de forma eficiente y automatizada.",
+            en: "The main challenge was to streamline the social media content creation process. Manual methods are slow, repetitive, and resource-intensive, which limits a team's ability to scale production and maintain a consistent, relevant digital presence. The goal was to find a way to generate content ideas and drafts efficiently and automatically."
+        },
+        solution: {
+            es: "Implementé un flujo de trabajo en n8n que utiliza modelos de lenguaje avanzados para buscar e interpretar noticias y analizar el contenido de los sitios web de los clientes. La automatización genera de manera inteligente tres publicaciones diarias para una parrilla semanal, optimizando los copies (copy-in y copy-out) y entregando un documento listo para el equipo de diseño. Esta solución reduce drásticamente el tiempo de producción, permite una mayor agilidad en la estrategia de contenido y asegura la coherencia y relevancia de las publicaciones.",
+            en: " implemented an n8n workflow that uses advanced language models to search and interpret news and analyze content from client websites. The automation intelligently generates three daily posts for a weekly grid, optimizing the copies (copy-in and copy-out) and delivering a document ready for the design team. This solution drastically reduces production time, enables greater agility in content strategy, and ensures the consistency and relevance of the posts."
+        },
+        prompt: {
+            es: "Objetivo: Analizar múltiples fuentes de información para generar un plan de contenido semanal coherente y relevante para las redes sociales de un cliente.  Instrucciones : Análisis del sitio web del cliente: Analiza el contenido principal, los servicios, los productos y la propuesta de valor del sitio web del cliente. Extrae los temas clave y el tono de comunicación. Análisis del blog del cliente: Revisa el blog del cliente. Identifica los artículos más recientes o con mayor potencial de reutilización. Decide si el contenido del blog es adecuado para una publicación en redes sociales o si una noticia externa sería más efectiva. Generación de parrilla semanal: Con base en los análisis anteriores, crea una parrilla de contenido para una semana. La parrilla debe incluir tres publicaciones por día, con los siguientes elementos: Título o encabezado: Un título atractivo para la publicación. Copy-in (texto principal): El texto de la publicación, optimizado para la plataforma de redes sociales (por ejemplo, con emojis, hashtags relevantes, un tono conversacional). Copy-out (llamada a la acción): Una llamada a la acción clara, como 'Más información en el link de la bio o ¡Comenta abajo tu opinión!'. Fuente: La URL de la noticia o del blog que se utilizó como base para la publicación. Output: El resultado debe ser un documento en Google Docs que contenga: El resumen de cada uno de los análisis (del sitio web, noticias y blog). La parrilla de contenido semanal estructurada y completa, lista para ser enviada al equipo de diseño.",
+            en: "Objective: Analyze multiple sources of information to generate a coherent and relevant weekly content plan for a client's social media.Instructions:Client Website Analysis: Analyze the main content, services, products, and value proposition of the client's website. Extract key themes and the communication tone.Relevant News Analysis: Search for and interpret recent news related to the client's topics of interest (e.g., industry trends, important events, innovations). Identify those that are most relevant and can generate engagement.Client Blog Analysis: Review the client's blog. Identify the most recent articles or those with the highest potential for reuse. Decide if the blog content is suitable for a social media post or if an external news item would be more effective.Weekly Grid Generation: Based on the previous analyses, create a content grid for one week. The grid should include three posts per day, with the following elements:Title or Headline: An attractive title for the post.Copy-in (main text): The text of the post, optimized for the social media platform (e.g., with emojis, relevant hashtags, a conversational tone).Copy-out (call to action): A clear call to action, such as More info in the link in bio or Comment your opinion below!.Source: The URL of the news or blog used as the basis for the post.Output: The output should be a Google Docs document containing:A summary of each analysis (of the website, news, and blog).The structured and complete weekly content grid, ready to be sent to the design team."
+        },
+        modelUsed: "N8N, Gemini Pro, ChatGpt, Claude",
+        processImages: ["/AutoProcess1.png", "/AutoProcess2.png", "/AutoProcess3.png",],
+        finalMockups: ["/AutoFinal.png"]
+    }
+];

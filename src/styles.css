@@ -1,0 +1,94 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Sulphur Point", sans-serif;
+  background-color: #F2F2F2;
+  color: #000000;
+}
+
+/* --- Animaciones Generales --- */
+@keyframes modal-enter {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+.animate-modal-enter {
+  animation: modal-enter 0.3s ease-out forwards;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.animate-scroll {
+  animation: scroll 80s linear infinite;
+}
+
+/* --- Botón de Descarga de CV --- */
+.cv-download-button .download-icon-container {
+  transition: all 0.5s cubic-bezier(0.77, 0, 0.175, 1);
+}
+.cv-download-button:hover .download-icon-container {
+  transform: translateY(100%);
+}
+.cv-download-button:hover .download-icon-container svg polyline,
+.cv-download-button:hover .download-icon-container svg line {
+  animation: cv-arrow-bounce 1s infinite;
+}
+@keyframes cv-arrow-bounce {
+  0% { transform: translateY(0%); }
+  50% { transform: translateY(-15%); }
+  100% { transform: translateY(0%); }
+}
+
+/* --- Tarjeta de Red Social --- */
+.social-card-particles span {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #B6B09F;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  animation: particleFloat 3s infinite;
+}
+
+.social-card-group:hover .social-card-particles span {
+  opacity: 1;
+}
+
+@keyframes particleFloat {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(calc(var(--x, 0) * 20px), calc(var(--y, 0) * 20px));
+    opacity: 0;
+  }
+}
+.social-card-particles span:nth-child(1) { --x: 1; --y: -1; top: 40%; left: 20%; animation-delay: 0s; }
+.social-card-particles span:nth-child(2) { --x: -1; --y: -1; top: 60%; right: 20%; animation-delay: 0.5s; }
+.social-card-particles span:nth-child(3) { --x: 0.5; --y: 1; top: 20%; left: 40%; animation-delay: 1s; }
+.social-card-particles span:nth-child(4) { --x: -0.5; --y: 1; top: 80%; right: 40%; animation-delay: 1.5s; }
+.social-card-particles span:nth-child(5) { --x: 1; --y: 0.5; top: 30%; left: 60%; animation-delay: 2s; }
+.social-card-particles span:nth-child(6) { --x: -1; --y: 0.5; top: 70%; right: 60%; animation-delay: 2.5s; }
+
+.social-card-title-gradient {
+  background: linear-gradient(45deg, #F2F2F2, #B6B09F);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
