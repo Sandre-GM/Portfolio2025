@@ -1,16 +1,1 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
-# Graphic Design Portfolio
-
-A professional web application showcasing graphic design work and projects.
-
-## Run Locally
-
-**Prerequisites:** Node.js
-
-1. Install dependencies:
-   `npm install`
-2. Run the app:
-   `npm run dev`
+"This is my portfolio 2025"

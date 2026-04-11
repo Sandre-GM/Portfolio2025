@@ -6,7 +6,7 @@ export const AI_PROJECTS_DATA: AiProject[] = [
     {
         id: 1,
         title: { es: "IA para Redes Sociales", en: "Social Media with IA" },
-        coverImageUrl: "/XeroPick.png",
+        coverImageUrl: "/projects/xeropick/XeroPick.png",
         description: {
             es: "Una exploración de la fusión entre la estética orgánica y la robótica para crear un conjunto de iconos de aplicaciones único. La IA generó conceptos iniciales que luego fueron refinados y vectorizados.",
             en: "An exploration of fusing organic and robotic aesthetics to create a unique app icon set. The AI generated initial concepts which were then refined and vectorized."
@@ -24,13 +24,13 @@ export const AI_PROJECTS_DATA: AiProject[] = [
             en: "Create an image where you integrate the product from the second image into the first image, change the colors to aqua green tones, and instead of mint leaves, the elements should relate to the wintergreen flavor, incorporating wintergreen plant leaves as well as some berries, in a cinematic style, realistic 4k lighting, image coherence without deformity, keep texts legible and create a sense of movement. Prompt for animation: Dynamically animate the falling leaves behind the main product, do not modify the product text, simple cinematic quality ease-out animation."
         },
         modelUsed: "Gpt 4 y Gemini 2.5 Flash",
-        processImages: ["/XeroPickProcess1.jpg", "/XeroPickProcess2.jpg"],
-        finalMockups: ["/XeroPickFinal1.png", "/XeroPickFinal.png"]
+        processImages: ["/projects/xeropick/XeroPickProcess1.jpg", "/projects/xeropick/XeroPickProcess2.jpg"],
+        finalMockups: ["/projects/xeropick/XeroPickFinal1.png", "/projects/xeropick/XeroPickFinal.png"]
     },
     {
         id: 2,
         title: { es: "Automatización de Parrilla de Contenidos", en: "Content Packaging Automation" },
-        coverImageUrl: "AutoFinal.png",
+        coverImageUrl: "/projects/auto/AutoFinal.png",
         description: {
             es: "Desarrollé una solución de automatización con n8n que integra IA (Gemini Pro, Claude y ChatGPT) para generar parrillas de contenido para redes sociales. El sistema analiza sitios web de clientes y noticias relevantes, produce borradores de publicaciones optimizados y los entrega directamente en Google Docs para su revisión y diseño.",
             en: "I developed an automation solution using n8n that integrates AI (Gemini Pro, Claude, and ChatGPT) to generate social media content grids. The system analyzes client websites and relevant news, produces optimized post drafts, and delivers them directly to Google Docs for review and design."
@@ -48,7 +48,7 @@ export const AI_PROJECTS_DATA: AiProject[] = [
             en: "Objective: Analyze multiple sources of information to generate a coherent and relevant weekly content plan for a client's social media.Instructions:Client Website Analysis: Analyze the main content, services, products, and value proposition of the client's website. Extract key themes and the communication tone.Relevant News Analysis: Search for and interpret recent news related to the client's topics of interest (e.g., industry trends, important events, innovations). Identify those that are most relevant and can generate engagement.Client Blog Analysis: Review the client's blog. Identify the most recent articles or those with the highest potential for reuse. Decide if the blog content is suitable for a social media post or if an external news item would be more effective.Weekly Grid Generation: Based on the previous analyses, create a content grid for one week. The grid should include three posts per day, with the following elements:Title or Headline: An attractive title for the post.Copy-in (main text): The text of the post, optimized for the social media platform (e.g., with emojis, relevant hashtags, a conversational tone).Copy-out (call to action): A clear call to action, such as More info in the link in bio or Comment your opinion below!.Source: The URL of the news or blog used as the basis for the post.Output: The output should be a Google Docs document containing:A summary of each analysis (of the website, news, and blog).The structured and complete weekly content grid, ready to be sent to the design team."
         },
         modelUsed: "N8N, Gemini Pro, ChatGpt, Claude",
-        processImages: ["/AutoProcess1.png", "/AutoProcess2.png", "/AutoProcess3.png",],
-        finalMockups: ["/AutoFinal.png"]
+        processImages: ["/projects/auto/AutoProcess1.png", "/projects/auto/AutoProcess2.png", "/projects/auto/AutoProcess3.png",],
+        finalMockups: ["/projects/auto/AutoFinal.png"]
     }
 ];

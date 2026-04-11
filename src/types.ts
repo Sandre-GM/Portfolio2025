@@ -1,6 +1,11 @@
 
 import React from 'react';
 
+/**
+ * @typedef {'en' | 'es'} Language - Define los idiomas soportados por la aplicación.
+ */
+export type Language = 'en' | 'es';
+
 export type TranslatedString = {
     en: string;
     es: string;
@@ -22,18 +27,20 @@ export interface ProfileData {
     title: TranslatedString;
     location: string;
     profilePictureUrl: string;
+    heroImageUrl: string;
     bio: TranslatedString;
     interests: { en: string[], es: string[] };
     skills: Skill[];
     contact: Contact;
-    cvUrl: string;
+    cvUrl: TranslatedString;
     motionGraphicsVideoUrl?: string;
 }
 
-export type TranslatedProfileData = Omit<ProfileData, 'title' | 'bio' | 'interests'> & {
+export type TranslatedProfileData = Omit<ProfileData, 'title' | 'bio' | 'interests' | 'cvUrl'> & {
     title: string;
     bio: string;
     interests: string[];
+    cvUrl: string;
 };
 
 

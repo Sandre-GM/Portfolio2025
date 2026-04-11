@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Notas locales
+FUTURE_IMPROVEMENTS.txt
+
+# Recursos de diseño (solo locales)
+Public/projects/
+Public/social/

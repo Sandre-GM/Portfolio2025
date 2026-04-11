@@ -4,8 +4,8 @@
 // tocar la lógica de los componentes.
 export const UI_TEXT = {
     header: {
-        es: { work: "Proyectos", motion: "Motion", ai: "IA", code: "Código", about: "Sobre mí", contact: "Contacto" },
-        en: { work: "Work", motion: "Motion", ai: "AI", code: "Code", about: "About", contact: "Contact" },
+        es: { work: "Proyectos", uiUx: "UI/UX", motion: "Motion", ai: "IA", code: "Código", about: "Sobre mí", contact: "Contacto" },
+        en: { work: "Work", uiUx: "UI/UX", motion: "Motion", ai: "AI", code: "Code", about: "About", contact: "Contact" },
     },
     about: {
         es: {
